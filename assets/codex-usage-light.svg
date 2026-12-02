@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
-<title id="title">LEC1224 · OpenAI Codex usage</title><desc id="description">Lifetime tokens 17707231324. Current streak 55 days. Latest returned activity: Nov 30, 2026. Token usage is separate from GitHub contributions.</desc>
+<title id="title">LEC1224 · OpenAI Codex usage</title><desc id="description">Lifetime tokens 18280873725. Current streak 56 days. Latest returned activity: Dec 1, 2026. Token usage is separate from GitHub contributions.</desc>
 <style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;fill:#1f2328;font-size:12px}.heading{font-size:25px;font-weight:750;letter-spacing:.7px}.value{font-size:21px;font-weight:650}.label{font-size:12px;fill:#59636e}.section{font-size:14px;font-weight:600}.muted{fill:#59636e;font-size:11px}</style>
 <rect x=".5" y=".5" width="959" height="339" rx="16" fill="#ffffff" stroke="#d1d9e0"/>
 <text x="28" y="42" text-anchor="start" class="heading">OPENAI CODEX USAGE</text>
 <text x="932" y="39" text-anchor="end" class="label">@LEC1224</text>
 <rect x="28" y="62" width="904" height="78" rx="10" fill="#f6f8fa" stroke="#d1d9e0"/>
-<g><title>Lifetime tokens: 17,707,231,324 tokens</title>
-<text x="118.4" y="96" text-anchor="middle" class="value">17.7B</text>
+<g><title>Lifetime tokens: 18,280,873,725 tokens</title>
+<text x="118.4" y="96" text-anchor="middle" class="value">18.3B</text>
 <text x="118.4" y="121" text-anchor="middle" class="label">Lifetime tokens</text>
 </g>
 <path d="M 208.8 79 v44" stroke="#d1d9e0"/>
@@ -20,13 +20,13 @@
 <text x="480" y="121" text-anchor="middle" class="label">Longest task</text>
 </g>
 <path d="M 570.4000000000001 79 v44" stroke="#d1d9e0"/>
-<g><title>Longest streak: 55 days</title>
-<text x="660.8000000000001" y="96" text-anchor="middle" class="value">55 days</text>
+<g><title>Longest streak: 56 days</title>
+<text x="660.8000000000001" y="96" text-anchor="middle" class="value">56 days</text>
 <text x="660.8000000000001" y="121" text-anchor="middle" class="label">Longest streak</text>
 </g>
 <path d="M 751.2 79 v44" stroke="#d1d9e0"/>
-<g><title>Current streak: 55 days</title>
-<text x="841.6" y="96" text-anchor="middle" class="value">55 days</text>
+<g><title>Current streak: 56 days</title>
+<text x="841.6" y="96" text-anchor="middle" class="value">56 days</text>
 <text x="841.6" y="121" text-anchor="middle" class="label">Current streak</text>
 </g>
 <text x="28" y="169" text-anchor="start" class="section">Token activity</text>
@@ -411,9 +411,10 @@
 <rect x="898" y="275" width="13" height="13" rx="3" fill="#c5e5ff"><title>2026-11-27: 49,712,969 recorded tokens</title></rect>
 <rect x="898" y="291" width="13" height="13" rx="3" fill="#0969da"><title>2026-11-28: 346,772,543 recorded tokens</title></rect>
 <rect x="914" y="195" width="13" height="13" rx="3" fill="#83c9ff"><title>2026-11-29: 84,602,742 recorded tokens</title></rect>
-<rect x="914" y="211" width="13" height="13" rx="3" fill="#83c9ff"><title>2026-11-30: 84,797,213 recorded tokens</title></rect>
-<rect x="914" y="227" width="13" height="13" rx="3" fill="#ebedf0"><title>2026-12-01: 0 recorded tokens</title></rect>
-<text x="28" y="323" text-anchor="start" class="muted">Latest returned activity: Nov 30, 2026</text>
+<rect x="914" y="211" width="13" height="13" rx="3" fill="#83c9ff"><title>2026-11-30: 126,069,611 recorded tokens</title></rect>
+<rect x="914" y="227" width="13" height="13" rx="3" fill="#0969da"><title>2026-12-01: 532,370,003 recorded tokens</title></rect>
+<rect x="914" y="243" width="13" height="13" rx="3" fill="#ebedf0"><title>2026-12-02: 0 recorded tokens</title></rect>
+<text x="28" y="323" text-anchor="start" class="muted">Latest returned activity: Dec 1, 2026</text>
 <text x="809" y="323" text-anchor="end" class="muted">Less</text>
 <rect x="817" y="312" width="12" height="12" rx="3" fill="#ebedf0"/>
 <rect x="833" y="312" width="12" height="12" rx="3" fill="#c5e5ff"/>
