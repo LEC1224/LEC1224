@@ -414,6 +414,7 @@
 <rect x="914" y="211" width="13" height="13" rx="3" fill="#0b4f87"><title>2026-11-30: 126,069,611 recorded tokens</title></rect>
 <rect x="914" y="227" width="13" height="13" rx="3" fill="#49b5ff"><title>2026-12-01: 532,370,003 recorded tokens</title></rect>
 <rect x="914" y="243" width="13" height="13" rx="3" fill="#21262d"><title>2026-12-02: 0 recorded tokens</title></rect>
+<rect x="914" y="259" width="13" height="13" rx="3" fill="#21262d"><title>2026-12-03: 0 recorded tokens</title></rect>
 <text x="28" y="323" text-anchor="start" class="muted">Latest returned activity: Dec 1, 2026</text>
 <text x="809" y="323" text-anchor="end" class="muted">Less</text>
 <rect x="817" y="312" width="12" height="12" rx="3" fill="#21262d"/>
